@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Post247 Auto</string>
+    <string name="accessibility_label">Post247 Auto - Hỗ trợ nhập mã kiện</string>
+    <string name="accessibility_service_description">Tự động điền mã vận đơn, mã kiện (/2, /3...) và bấm nút dấu + trên ứng dụng giao hàng Post247 theo yêu cầu của người dùng. Có thể dừng bất cứ lúc nào bằng nút bong bóng trên màn hình.</string>
+</resources>
